@@ -14,7 +14,7 @@
     - 关于markdown的介绍 https://en.wikipedia.org/wiki/Markdown
 - 点击***Commit new file***
 
-![](https://raw.githubusercontent.com/chengjun/dj2016/gh-pages/homework/chengjunwang/Snip20160908_10.png)
+![](https://raw.githubusercontent.com/data-journalism/dj2016/gh-pages/homework/chengjunwang/Snip20160908_10.png)
 
 - 回到自己的github仓库网页，检查提交结果。
 - 在自己的github仓库网页点击pull request将修改提交给data-journalism/dj2016
@@ -22,5 +22,5 @@
     - 输入title，比如**“homewok1”**
     - 点击一次**Create pull request**就可以成功提交
 
-![](https://raw.githubusercontent.com/chengjun/dj2016/gh-pages/homework/chengjunwang/Snip20160908_11.png)
+![](https://raw.githubusercontent.com/data-journalism/dj2016/gh-pages/homework/chengjunwang/Snip20160908_11.png)
 
