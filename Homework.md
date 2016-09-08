@@ -10,9 +10,8 @@
 - 首先，输入你们的groupname，比如chengjunwang
 - 然后，输入***“/”***符号
 - 最后，输入***“homework1.md”***
-
-关于markdown的介绍 https://en.wikipedia.org/wiki/Markdown
-在markdown文件中介绍小组成员名单，学号，各自擅长的数据新闻技巧、软件
-通过github客户端上传到自己的github仓库
-回到自己的github仓库网页，检查提交结果。
-在自己的github仓库网页点击pull request将修改提交给data-journalism/djclass2015
+- 在homework1当中，介绍小组成员名单，学号，邮箱
+- 关于markdown的介绍 https://en.wikipedia.org/wiki/Markdown
+- 点击***Commit new file***
+- 回到自己的github仓库网页，检查提交结果。
+- 在自己的github仓库网页点击pull request将修改提交给data-journalism/dj2016
