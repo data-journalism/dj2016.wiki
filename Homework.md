@@ -7,10 +7,10 @@
 
 ![](https://raw.githubusercontent.com/chengjun/dj2016/gh-pages/homework/chengjunwang/Snip20160908_9.png)
 
-- 输入你们的groupname，比如chengjunwang
-- 输入***/***符号
+- 首先，输入你们的groupname，比如chengjunwang
+- 然后，输入***“/”***符号
+- 最后，输入***“homework1.md”***
 
-在homework1文件夹中创建markdown文件。
 关于markdown的介绍 https://en.wikipedia.org/wiki/Markdown
 在markdown文件中介绍小组成员名单，学号，各自擅长的数据新闻技巧、软件
 通过github客户端上传到自己的github仓库
