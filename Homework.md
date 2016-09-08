@@ -15,3 +15,6 @@
 - 点击***Commit new file***
 - 回到自己的github仓库网页，检查提交结果。
 - 在自己的github仓库网页点击pull request将修改提交给data-journalism/dj2016
+    - 依次点击**new pull request**-->**Create pull request**
+    - 输入title，比如**“homewok1”**
+    - 点击一次**Create pull request**就可以成功提交
