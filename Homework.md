@@ -2,7 +2,7 @@
 
 
 ## 第一次课堂作业
-- 注册一个Github账号（注意需要邮箱验证📮）
+- 注册一个Github账号（一个小组只需要一个账号，注意需要邮箱验证📮）
 - 点击课程代码仓库[dj2016](https://github.com/data-journalism/dj2016)右上角的***“Fork”***按钮复制到自己的github页面
 
 ![](https://raw.githubusercontent.com/chengjun/dj2016/gh-pages/homework/chengjunwang/Snip20160908_9.png)
