@@ -158,6 +158,7 @@ read.csv("C:/targets.csv")
 
 - 下载安装R软件 [http://cran.r-project.org/](http://cran.r-project.org/)
 - 确保R软件安装完毕后，下载安装Rstudio。 [下载链接](https://www.rstudio.com/products/rstudio/download)
+- **注意！**安装R和RStudio时，安装路径中均不可出现中文，否则可能会出现一些不可预知的错误
 - 打开Rstudio， Rstudio-->File--->R script
 - 按ctrl+s（mac为command+s）命名并保存到本地github小组文件夹"homework2"当中
 - 打开[http://tryr.codeschool.com/](http://tryr.codeschool.com/)完成练习，先完成**前四节**。
