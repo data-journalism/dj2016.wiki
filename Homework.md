@@ -33,10 +33,29 @@
   - http://datanews.caixin.com/2013/2080/100612712/
   - http://echarts.baidu.com/doc/example/topic/aqi-china/index.html
 
-
-
-
 ## 第九次作业
+- 下载并安装processing https://processing.org/
+- 下载并安装p5.js editor http://p5js.org/download/
+- 下载processing的javascript mode插件 https://github.com/fjenett/javascript-mode-processing/issues/35
+- 将解压的JavaScriptMode文件夹放在 Users/你的用户名/Documents/Processing/modes/
+- 打开processing查看JavaScirptMode是否可以使用
+- 打开processing从File-->exmaples-->add examples当中安装Learning processing 2nd edition
+- 安装成功后在examples-->learning processing 2nd edition中寻找example_3_3_zoog_mouse代码
+- 将zoog的样式进行改变，改成“咸蛋超人奥特曼”的样式，加上胳膊，胳膊要像腿一样可以摆动。
+- 在java模式下将代码另存，找到另存得到的pde文件，从命名为zoog.pde
+- 设置mode为JavaScirptMode,运行结果输出为html文件，重命名为zoog.html，得到zoog.html和zoog_file文件夹（内有processing.js）
+- 最后，将zoog.pde、zoog.html和zoog_file文件夹三个放在名为“homework4”的文件夹
+- 回到`自己的`github仓库网页，检查提交结果。
+- 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/djclass2015
+
+
+- 上传到自己的github云端。
+- 在自己的github云端点pull request提交
+- 建议（可选）：观看一小时编程视频并获取个人证书 http://hello.processing.org/editor/
+- 建议（可选）：使用p5.js改写并实现以上完成的咸蛋超人的作品
+
+
+## 第八次作业
 - 了解和下载echarts http://echarts.baidu.com/
 - 熟悉echarts例子 http://echarts.baidu.com/doc/example.html
 - 引入echarts的方法 http://echarts.baidu.com/doc/doc.html#引入ECharts2
@@ -57,7 +76,7 @@
 - 另外，推荐h5小课程：http://study.163.com/course/introduction/1463018.htm
 
 
-## 第八次小作业
+## 第七次小作业
 - 请采用编写html代码的形式，生成以下样式的html网页。
 
 ![http://7lrzgn.com1.z0.glb.clouddn.com/homework.png](http://7lrzgn.com1.z0.glb.clouddn.com/homework.png)
@@ -72,7 +91,7 @@
 - 向大家推荐一门R编程课程:https://class.coursera.org/rprog-035/lecture
 有同学问是否可以使用R替代spss或stata或sas，答案是完全可以。
 
-## 第七次作业
+## 第六次作业
 - 使用R绘制统计图
 - 事先安装好ggplot2、lattice、ggthemes
 - 按照如下代码进行操作
@@ -83,7 +102,7 @@
 - 可以尝试换一些数据进行操作，比如data(iris)[***链接更新***]
 http://data-journalism.github.io/introduction/visualization_using_r.R.html
 
-## 第六次作业
+## 第五次作业
 - 打开anaconda python中的ipython notebook
  - 首先打开terminal。
   - mac用户打开terminal的方法 http://jingyan.baidu.com/article/ed2a5d1f34b8d409f6be17cf.html
@@ -104,7 +123,7 @@ http://data-journalism.github.io/introduction/visualization_using_r.R.html
 - 回到`自己的`github仓库网页，检查提交结果。
 - 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/djclass2015
 
-## 第五次作业
+## 第四次作业
 - 提出研究题目
 - 阐明要解决的问题和新闻价值
 - 到国家统计局、世界银行等寻找所需要的数据
@@ -113,28 +132,6 @@ http://data-journalism.github.io/introduction/visualization_using_r.R.html
 - 最后，将md文件放在名为“homework5”的文件夹
 - 回到`自己的`github仓库网页，检查提交结果。
 - 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/djclass2015
-
-
-## 第四次作业
-- 下载并安装processing https://processing.org/
-- 下载并安装p5.js editor http://p5js.org/download/
-- 下载processing的javascript mode插件 https://github.com/fjenett/javascript-mode-processing/issues/35
-- 将解压的JavaScriptMode文件夹放在 Users/你的用户名/Documents/Processing/modes/
-- 打开processing查看JavaScirptMode是否可以使用
-- 打开processing从File-->exmaples-->add examples当中安装Learning processing 2nd edition
-- 安装成功后在examples-->learning processing 2nd edition中寻找example_3_3_zoog_mouse代码
-- 将zoog的样式进行改变，改成“咸蛋超人奥特曼”的样式，加上胳膊，胳膊要像腿一样可以摆动。
-- 在java模式下将代码另存，找到另存得到的pde文件，从命名为zoog.pde
-- 设置mode为JavaScirptMode,运行结果输出为html文件，重命名为zoog.html，得到zoog.html和zoog_file文件夹（内有processing.js）
-- 最后，将zoog.pde、zoog.html和zoog_file文件夹三个放在名为“homework4”的文件夹
-- 回到`自己的`github仓库网页，检查提交结果。
-- 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/djclass2015
-
-
-- 上传到自己的github云端。
-- 在自己的github云端点pull request提交
-- 建议（可选）：观看一小时编程视频并获取个人证书 http://hello.processing.org/editor/
-- 建议（可选）：使用p5.js改写并实现以上完成的咸蛋超人的作品
 
 
 
