@@ -44,9 +44,9 @@
 - 将zoog的样式进行改变，改成“咸蛋超人奥特曼”的样式，加上胳膊，胳膊要像腿一样可以摆动。
 - 在java模式下将代码另存，找到另存得到的pde文件，从命名为zoog.pde
 - 设置mode为JavaScirptMode,运行结果输出为html文件，重命名为zoog.html，得到zoog.html和zoog_file文件夹（内有processing.js）
-- 最后，将zoog.pde、zoog.html和zoog_file文件夹三个放在名为“homework4”的文件夹
+- 最后，将zoog.pde、zoog.html和zoog_file文件夹三个放在名为“homework9”的文件夹
 - 回到`自己的`github仓库网页，检查提交结果。
-- 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/djclass2015
+- 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/dj2016
 
 
 - 上传到自己的github云端。
@@ -65,9 +65,9 @@
     - 参考 http://computational-communication.com/2015/12/echarts/
     - 采用自己找到的数据
     - 要求将不少于五个不同的数据可视化实现方式（如线图、饼图、地图、网络图、散点图、和弦图）放在一个html里
-    - 最后，将html网页放在名为“homework9”的文件夹
+    - 最后，将html网页放在名为“homework8”的文件夹
     - 回到`自己的`github仓库网页，检查提交结果。
-    - 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/djclass2015
+    - 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/dj2016
 
 - 同学反映不知道怎么把五个echarts的图放在一个网页，一个笨方法如下例子：http://chengjun.github.io/myecharts/multiple.html, 或者这个例子：http://chengjun.github.io/myecharts/all.html
     - 这个方法的要点是将每个图表放在一个指定id的div里。
@@ -81,9 +81,9 @@
 
 ![http://7lrzgn.com1.z0.glb.clouddn.com/homework.png](http://7lrzgn.com1.z0.glb.clouddn.com/homework.png)
 
-- 将html网页放在名为“homework8”的文件夹
+- 将html网页放在名为“homework7”的文件夹
 - 回到`自己的`github仓库网页，检查提交结果。
-- 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/djclass2015
+- 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/dj2016
 
 
  - 若图片未显示，可以尝试直接打开这个链接：http://7lrzgn.com1.z0.glb.clouddn.com/homework.png
@@ -95,9 +95,9 @@
 - 使用R绘制统计图
 - 事先安装好ggplot2、lattice、ggthemes
 - 按照如下代码进行操作
-- 将生成的html放在名为“homework7”的文件夹
+- 将生成的html放在名为“homework6”的文件夹
 - 回到`自己的`github仓库网页，检查提交结果。
-- 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/djclass2015
+- 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/dj2016
 
 - 可以尝试换一些数据进行操作，比如data(iris)[***链接更新***]
 http://data-journalism.github.io/introduction/visualization_using_r.R.html
@@ -119,9 +119,9 @@ http://data-journalism.github.io/introduction/visualization_using_r.R.html
  - 学习使用ipython notebook可参考 http://nbviewer.ipython.org/github/ipython/ipython/blob/2.x/examples/Notebook/Index.ipynb
  - ipython notebook对于科研的改变可参考 http://www.nature.com/news/interactive-notebooks-sharing-the-code-1.16261
 - 按照以下页面python代码抓取空气质量数据[***链接更新***] http://data-journalism.github.io/introduction/firstCrawler.html
-- 将最后生成的.ipynb文件放在名为“homework6”的文件夹
+- 将最后生成的.ipynb文件放在名为“homework5”的文件夹
 - 回到`自己的`github仓库网页，检查提交结果。
-- 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/djclass2015
+- 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/dj2016
 
 ## 第四次作业
 - 提出研究题目
@@ -129,9 +129,9 @@ http://data-journalism.github.io/introduction/visualization_using_r.R.html
 - 到国家统计局、世界银行等寻找所需要的数据
 - 将以上三点以md的形式提交到小组repo中
 - 下载并安装anaconda python https://www.continuum.io/downloads 注意选择2.7版本
-- 最后，将md文件放在名为“homework5”的文件夹
+- 最后，将md文件放在名为“homework4”的文件夹
 - 回到`自己的`github仓库网页，检查提交结果。
-- 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/djclass2015
+- 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/dj2016
 
 
 
@@ -144,7 +144,7 @@ http://data-journalism.github.io/introduction/visualization_using_r.R.html
 - 在6.3 loading data frames的学习中，要新建这两个文件"targets.csv" "infantry.txt"，新建之后你可以把这些数据放在任意一个文件夹，比如D盘里的名为data的文件夹，那么路径名就是："D:/data/targets.csv"
 - 最后，将compile成的html和R代码一同上放在名为“homework3”的文件夹
 - 回到`自己的`github仓库网页，检查提交结果。
-- 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/djclass2015
+- 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/dj2016
 
 
 ```R
@@ -178,7 +178,7 @@ read.csv("C:/targets.csv")
 - Rstudio会说Install Required Packages，按yes  同意安装，等候2分钟安装完毕，自动开始compile
 - 最后，将compile成的html和R代码一同上放在名为“homework2”的文件夹
 - 回到`自己的`github仓库网页，检查提交结果。
-- 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/djclass2015
+- 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/dj2016
 
 
 
