@@ -102,6 +102,12 @@
 - 可以尝试换一些数据进行操作，比如data(iris)[***链接更新***]
 http://data-journalism.github.io/introduction/visualization_using_r.R.html
 
+## 期中作业 （期中加分项目、期末必选项目）
+- 抓取“中国领导干部数据库”所有个人页面 http://cpc.people.com.cn/gbzl/flcx.html
+- 提取以下部分信息：姓名、简介、出生年月性别、籍贯、民族、毕业院校、学历/学位、入党时间、参加工作时间、主要经历
+- 计算最大出生年、最小出生年、出生年与入党时间的皮尔逊相关系数
+
+
 ## 第五次作业
 - 打开anaconda python中的ipython notebook
  - 首先打开terminal。
