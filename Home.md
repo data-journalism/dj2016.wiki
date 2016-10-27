@@ -3,7 +3,7 @@
 ## 到课情况统计（每周更新）
 需设置浏览器的文本编码为GB18030
 
-https://data-journalism.github.io/dj2016/数据新闻2016课程选课同学名单.htm
+https://data-journalism.github.io/dj2016/签到表.htm
 
 ## 参加第一届计算传播学论坛同学
 
