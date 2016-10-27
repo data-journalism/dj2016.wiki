@@ -1,4 +1,4 @@
-Welcome to the dj2016 wiki!
+# Welcome to the dj2016 wiki!
 
 # 到课情况统计（每周更新）
 需设置浏览器的文本编码为GB18030
