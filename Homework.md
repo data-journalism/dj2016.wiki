@@ -91,11 +91,11 @@
 - 向大家推荐一门R编程课程:https://class.coursera.org/rprog-035/lecture
 有同学问是否可以使用R替代spss或stata或sas，答案是完全可以。
 
-## 第六次作业
+## 第七次作业
 - 使用R绘制统计图
 - 事先安装好ggplot2、lattice、ggthemes
 - 按照如下代码进行操作
-- 将生成的html放在名为“homework6”的文件夹
+- 将生成的html放在名为“homework7”的文件夹
 - 回到`自己的`github仓库网页，检查提交结果。
 - 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/dj2016
 
