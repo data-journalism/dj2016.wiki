@@ -107,7 +107,7 @@ http://data-journalism.github.io/introduction/visualization_using_r.R.html
 - 使用Rstudio进行以下练习
 - 安装R包ggplot2、dplyr、reshape2
 - 输入anscombe，即可查看anscombe数据。
-- 执行以下代码 http://computational-communication.com/2016/09/%E5%8F%AF%E8%A7%86%E5%8C%96%E7%9A%84%E9%87%8D%E8%A6%81%E6%80%A7/
+- 执行以下代码 http://data-journalism.github.io/introduction/anscombe.html
 - 将最后生成的.html文件放在名为“homework6”的文件夹
 - 回到`自己的`github仓库网页，检查提交结果。
 - 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/dj2016
