@@ -102,6 +102,16 @@
 - 可以尝试换一些数据进行操作，比如data(iris)[***链接更新***]
 http://data-journalism.github.io/introduction/visualization_using_r.R.html
 
+
+##第六次作业：安斯库姆数据练习
+- 使用Rstudio进行以下练习
+- 安装R包ggplot2、dplyr、reshape2
+- 执行以下代码 http://computational-communication.com/2016/09/%E5%8F%AF%E8%A7%86%E5%8C%96%E7%9A%84%E9%87%8D%E8%A6%81%E6%80%A7/
+- 将最后生成的.html文件放在名为“homework6”的文件夹
+- 回到`自己的`github仓库网页，检查提交结果。
+- 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/dj2016
+
+
 ## 期中作业 （期中加分项目、期末必选项目）
 - 抓取“中国领导干部数据库”所有个人页面 http://cpc.people.com.cn/gbzl/flcx.html
 - 提取以下部分信息：姓名、简介、出生年月性别、籍贯、民族、毕业院校、学历/学位、入党时间、参加工作时间、主要经历
