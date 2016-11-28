@@ -33,7 +33,7 @@
   - http://datanews.caixin.com/2013/2080/100612712/
   - http://echarts.baidu.com/doc/example/topic/aqi-china/index.html
 
-## 第九次作业
+## 第十次作业
 - 下载并安装processing https://processing.org/
 - 下载并安装p5.js editor http://p5js.org/download/
 - 下载processing的javascript mode插件 https://github.com/fjenett/javascript-mode-processing/issues/35
@@ -55,7 +55,7 @@
 - 建议（可选）：使用p5.js改写并实现以上完成的咸蛋超人的作品
 
 
-## 第八次作业
+## 第九次作业
 - 了解和下载echarts http://echarts.baidu.com/
 - 熟悉echarts例子 http://echarts.baidu.com/doc/example.html
 - 引入echarts的方法 http://echarts.baidu.com/doc/doc.html#引入ECharts2
@@ -76,7 +76,7 @@
 - 另外，推荐h5小课程：http://study.163.com/course/introduction/1463018.htm
 
 
-## 第七次小作业
+## 第八次小作业
 - 请采用编写html代码的形式，生成以下样式的html网页。
 
 ![http://7lrzgn.com1.z0.glb.clouddn.com/homework.png](http://7lrzgn.com1.z0.glb.clouddn.com/homework.png)
