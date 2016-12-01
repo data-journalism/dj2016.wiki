@@ -77,16 +77,18 @@
 
 
 ## 第八次小作业
-- 请采用编写html代码的形式，生成以下样式的html网页。
+- 请采用以下信息制作一个信息图
 
-![http://7lrzgn.com1.z0.glb.clouddn.com/homework.png](http://7lrzgn.com1.z0.glb.clouddn.com/homework.png)
+![https://raw.githubusercontent.com/data-journalism/dj2016/gh-pages/infodesign.png](https://raw.githubusercontent.com/data-journalism/dj2016/gh-pages/infodesign.png)
 
-- 将html网页放在名为“homework7”的文件夹
+- 将作品放在名为“homework8”的文件夹
 - 回到`自己的`github仓库网页，检查提交结果。
 - 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/dj2016
 
 
- - 若图片未显示，可以尝试直接打开这个链接：http://7lrzgn.com1.z0.glb.clouddn.com/homework.png
+ - 若图片未显示，可以尝试直接打开这个链接：https://raw.githubusercontent.com/data-journalism/dj2016/gh-pages/infodesign.png
+
+
 - 学习html的网站：http://www.w3school.com.cn/
 - 向大家推荐一门R编程课程:https://class.coursera.org/rprog-035/lecture
 有同学问是否可以使用R替代spss或stata或sas，答案是完全可以。
