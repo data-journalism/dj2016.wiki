@@ -56,22 +56,22 @@
 
 
 ## 第九次作业
-- 了解和下载echarts http://echarts.baidu.com/
-- 熟悉echarts例子 http://echarts.baidu.com/doc/example.html
-- 引入echarts的方法 http://echarts.baidu.com/doc/doc.html#引入ECharts2
-- 表格数据转换工具 http://echarts.baidu.com/doc/spreadsheet.html
+- 了解和下载echarts http://echarts.baidu.com/tutorial.html#ECharts%20%E7%89%B9%E6%80%A7%E4%BB%8B%E7%BB%8D
+- 使用echarts的方法 http://echarts.baidu.com/tutorial.html#5%20%E5%88%86%E9%92%9F%E4%B8%8A%E6%89%8B%20ECharts
+- 强烈推荐使用**echarts基础模板** http://data-journalism.github.io/echarts3/echarts_0_model_full.html [查看源代码]
+- 将不同的echarts图表放在不同的div里面，例如 https://data-journalism.github.io/echarts3/echarts_5min.html
+    - 这个方法的要点是将每个图表放在一个指定id的div里。
+    - 这个时候可以通过css文件指定不同div在页面的位置等属性
 - ECharts 地图数据在线生成工具 http://ecomfe.github.io/echarts-map-tool/
+- 复制echarts gallery的一些例子见：https://github.com/data-journalism/echarts3
+
 - 作业内容：
-    - 参考 http://computational-communication.com/2015/12/echarts/
     - 采用自己找到的数据
     - 要求将不少于五个不同的数据可视化实现方式（如线图、饼图、地图、网络图、散点图、和弦图）放在一个html里
-    - 最后，将html网页放在名为“homework8”的文件夹
+    - 最后，将html网页放在名为“homework9”的文件夹
     - 回到`自己的`github仓库网页，检查提交结果。
     - 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/dj2016
 
-- 同学反映不知道怎么把五个echarts的图放在一个网页，一个笨方法如下例子：http://chengjun.github.io/myecharts/multiple.html, 或者这个例子：http://chengjun.github.io/myecharts/all.html
-    - 这个方法的要点是将每个图表放在一个指定id的div里。
-    - 这个时候可以通过css文件指定不同div在页面的位置等属性
 
 - 另外，推荐h5小课程：http://study.163.com/course/introduction/1463018.htm
 
