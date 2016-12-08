@@ -16,7 +16,20 @@
 1. 可视化工具使用方法介绍（一次，课堂讲解ppt+公众号文章， 20%）
 1. 小组期末《数据新闻项目》（第8周课堂讲解小组项目计划ppt+项目说明书+期末项目展示， 20%）
 
+# Welcome to the dj2016 wiki!
 
+## 到课情况统计（每周更新）
+需设置浏览器的文本编码为GB18030
+
+https://data-journalism.github.io/dj2016/attendance.htm
+
+## 参加第一届计算传播学论坛同学
+
+曹颖、王君梁、张苏涵、牟萌、张天娇、薛语寒、李亦云、李月、李昕、罗淇文
+
+## Processing Examples
+- [Tree](http://data-journalism.github.io/dj2016/vis/tree/) Source: http://processing.org/tutorials/
+- [Flocking](https://data-journalism.github.io/dj2016/vis/flock/)
 
 # 期末大作业（Final Group Project）
 要求：
