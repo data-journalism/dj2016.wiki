@@ -39,9 +39,9 @@ https://data-journalism.github.io/dj2016/attendance.htm
 - 要有文字介绍，有新闻价值
 - 最后，将html网页放在名为“FinalProject”的文件夹
     - 回到`自己的`github仓库网页，检查提交结果。
-    - 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/djclass2015
+    - 在`自己的`github仓库网页点击**pull request**将修改提交给data-journalism/djclass2016
 
-- Deadline: 2015年农历大年夜
+- Deadline: 2016年农历大年夜
 - 参考案例
   - http://datanews.caixin.com/2013/2080/100612712/
   - http://echarts.baidu.com/doc/example/topic/aqi-china/index.html
